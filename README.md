@@ -21,7 +21,7 @@ Python'un kendi metin fonksiyonları Türkçeyi bilmez:
 pip install turkcekit
 ```
 
-Python 3.9 ve üzeri gerekir.
+Python 3.10 ve üzeri gerekir.
 
 ## Kullanım
 
