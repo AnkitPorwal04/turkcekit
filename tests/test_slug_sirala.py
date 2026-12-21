@@ -1,6 +1,6 @@
 import pytest
 
-from turkcekit import ascii_yap, sirala, slug
+from turkce_metin import ascii_yap, sirala, slug
 
 
 @pytest.mark.parametrize(

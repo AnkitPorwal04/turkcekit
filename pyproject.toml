@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "turkcekit"
+name = "turkce-metin"
 dynamic = ["version"]
 description = "Türkçe metin araçları: doğru büyük/küçük harf, sayıyı ve parayı yazıya çevirme, slug, Türk alfabesine göre sıralama."
 readme = "README.md"
@@ -31,10 +31,10 @@ Homepage = "https://github.com/bdurrahman/turkcekit"
 Issues = "https://github.com/bdurrahman/turkcekit/issues"
 
 [tool.hatch.version]
-path = "src/turkcekit/__init__.py"
+path = "src/turkce_metin/__init__.py"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/turkcekit"]
+packages = ["src/turkce_metin"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "src"]

@@ -1,6 +1,6 @@
 import pytest
 
-from turkcekit import baslik, buyuk_harf, ilk_harf_buyuk, kucuk_harf
+from turkce_metin import baslik, buyuk_harf, ilk_harf_buyuk, kucuk_harf
 
 
 @pytest.mark.parametrize(

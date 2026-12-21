@@ -1,4 +1,4 @@
-"""turkcekit: Türkçe metinler için küçük ve bağımlılıksız araçlar."""
+"""turkce-metin: Türkçe metinler için küçük ve bağımlılıksız araçlar."""
 
 from .harf import baslik, buyuk_harf, ilk_harf_buyuk, kucuk_harf
 from .sayi import parayi_yaziya, sayiyi_yaziya

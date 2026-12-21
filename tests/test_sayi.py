@@ -2,7 +2,7 @@ from decimal import Decimal
 
 import pytest
 
-from turkcekit import parayi_yaziya, sayiyi_yaziya
+from turkce_metin import parayi_yaziya, sayiyi_yaziya
 
 
 @pytest.mark.parametrize(

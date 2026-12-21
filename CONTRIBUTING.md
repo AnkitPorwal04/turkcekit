@@ -25,4 +25,4 @@ pytest
 3. Değişikliği `CHANGELOG.md` dosyasının "Yayınlanmamış" bölümüne bir satırla yazın.
 4. Yeni fonksiyonların Türkçe açıklaması (docstring) ve bir örneği olsun.
 
-Bağımlılık eklemekten kaçınıyoruz: `turkcekit` hiçbir ek paket gerektirmemeli.
+Bağımlılık eklemekten kaçınıyoruz: `turkce-metin` hiçbir ek paket gerektirmemeli.

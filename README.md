@@ -1,4 +1,4 @@
-# turkcekit
+# turkce-metin
 
 [![Testler](https://github.com/bdurrahman/turkcekit/actions/workflows/test.yml/badge.svg)](https://github.com/bdurrahman/turkcekit/actions/workflows/test.yml)
 
@@ -13,12 +13,12 @@ Python'un kendi metin fonksiyonları Türkçeyi bilmez:
 ['elma', 'çay', 'şeker']        # doğrusu: çay, elma, şeker
 ```
 
-`turkcekit` bu sorunları çözer.
+`turkce-metin` bu sorunları çözer.
 
 ## Kurulum
 
 ```bash
-pip install turkcekit
+pip install turkce-metin
 ```
 
 Python 3.10 ve üzeri gerekir.
@@ -28,7 +28,7 @@ Python 3.10 ve üzeri gerekir.
 ### Doğru büyük/küçük harf
 
 ```python
-from turkcekit import buyuk_harf, kucuk_harf, baslik, ilk_harf_buyuk
+from turkce_metin import buyuk_harf, kucuk_harf, baslik, ilk_harf_buyuk
 
 buyuk_harf("istanbul ılık")          # 'İSTANBUL ILIK'
 kucuk_harf("IŞIK İZMİR")             # 'ışık izmir'
@@ -39,7 +39,7 @@ ilk_harf_buyuk("iSTANBUL GÜZEL")     # 'İstanbul güzel'
 ### Sayıyı yazıya çevirme
 
 ```python
-from turkcekit import sayiyi_yaziya
+from turkce_metin import sayiyi_yaziya
 
 sayiyi_yaziya(1923)                 # 'bin dokuz yüz yirmi üç'
 sayiyi_yaziya(-15)                  # 'eksi on beş'
@@ -49,7 +49,7 @@ sayiyi_yaziya(250, bitisik=True)    # 'ikiyüzelli'
 ### Parayı yazıya çevirme (fatura, çek, makbuz)
 
 ```python
-from turkcekit import parayi_yaziya
+from turkce_metin import parayi_yaziya
 
 parayi_yaziya(1250.40)
 # 'bin iki yüz elli Türk lirası kırk kuruş'
@@ -66,7 +66,7 @@ Tutar `float`, `int`, `Decimal` ya da `"1250,40"` gibi bir metin olabilir. Kuru�
 ### Slug (internet adresi) üretme
 
 ```python
-from turkcekit import slug, ascii_yap
+from turkce_metin import slug, ascii_yap
 
 slug("Çok Güzel Bir İstanbul Gezisi!")   # 'cok-guzel-bir-istanbul-gezisi'
 slug("Türkçe metin", ayirici="_")        # 'turkce_metin'
@@ -76,7 +76,7 @@ ascii_yap("Çağrı Öğüt")                  # 'Cagri Ogut'
 ### Türk alfabesine göre sıralama
 
 ```python
-from turkcekit import sirala, sirala_anahtari
+from turkce_metin import sirala, sirala_anahtari
 
 sirala(["şeker", "çay", "sabun", "elma", "ılık", "ikra"])
 # ['çay', 'elma', 'ılık', 'ikra', 'sabun', 'şeker']
